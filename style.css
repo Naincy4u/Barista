@@ -1,0 +1,298 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#faf7f2;
+    color:#333;
+}
+
+/* Header */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:75px;
+    background:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 8%;
+    box-shadow:0 3px 15px rgba(0,0,0,.08);
+    z-index:1000;
+}
+
+.logo{
+    font-size:32px;
+    color:#6F4E37;
+    font-family:'Playfair Display',serif;
+    font-weight:bold;
+}
+
+.logo i{
+    color:#C89B3C;
+}
+
+nav{
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    color:#333;
+    text-decoration:none;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#C89B3C;
+}
+
+.menu-btn{
+    display:none;
+    font-size:28px;
+    cursor:pointer;
+}
+
+/* Hero */
+
+.hero{
+    margin-top:75px;
+    width:100%;
+}
+
+.hero img{
+    width:100%;
+    height:auto;
+    display:block;
+}
+
+/* About */
+
+.about{
+    display:flex;
+    align-items:center;
+    gap:50px;
+    padding:80px 8%;
+    flex-wrap:wrap;
+}
+
+.about-img,
+.about-text{
+    flex:1;
+}
+
+.about-img img{
+    width:100%;
+    border-radius:20px;
+}
+
+.about-text h2{
+    font-size:42px;
+    color:#6F4E37;
+    margin-bottom:20px;
+    font-family:'Playfair Display',serif;
+}
+
+.about-text p{
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 28px;
+    background:#C89B3C;
+    color:#fff;
+    text-decoration:none;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#6F4E37;
+}
+
+/* Menu */
+
+.menu{
+    padding:80px 8%;
+}
+
+.menu h2,
+.gallery h2,
+.contact h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:42px;
+    color:#6F4E37;
+    font-family:'Playfair Display',serif;
+}
+
+.menu-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#fff;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    padding:15px;
+}
+
+.card h3{
+    margin:15px 0;
+}
+
+.card p{
+    color:#C89B3C;
+    margin-bottom:20px;
+}
+
+/* Gallery */
+
+.gallery{
+    padding:80px 8%;
+}
+
+.gallery-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.gallery-box img{
+    width:100%;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.gallery-box img:hover{
+    transform:scale(1.05);
+}
+
+/* Contact */
+
+.contact{
+    padding:80px 8%;
+}
+
+form{
+    max-width:600px;
+    margin:auto;
+}
+
+form input,
+form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+form textarea{
+    height:150px;
+}
+
+form button{
+    width:100%;
+    padding:15px;
+    border:none;
+    background:#C89B3C;
+    color:#fff;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+/* Footer */
+
+footer{
+    background:#2E1F18;
+    color:#fff;
+    text-align:center;
+    padding:25px;
+}
+
+/* Top Button */
+
+#topBtn{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    background:#C89B3C;
+    color:#fff;
+    display:none;
+    cursor:pointer;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.menu-btn{
+    display:block;
+}
+
+nav{
+    position:absolute;
+    top:75px;
+    left:-100%;
+    width:100%;
+    background:#fff;
+    flex-direction:column;
+    align-items:center;
+    padding:20px;
+    transition:.4s;
+}
+
+nav.active{
+    left:0;
+}
+
+.about{
+    flex-direction:column;
+}
+
+.about-text h2,
+.menu h2,
+.gallery h2,
+.contact h2{
+    font-size:32px;
+}
+
+.hero img{
+    width:100%;
+    height:auto;
+}
+
+}
